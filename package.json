@@ -6,12 +6,27 @@
   "scripts": {
     "start": "nodemon --ext js,css,html --exec electron .",
     "dev": "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.ae.screencapturer",
+    "productName": "Screen Capturer",
+    "files": [
+      "**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "mac": {
+      "icon": "assets/icon.icns"
+    }
   },
   "author": "rayyjeb",
   "license": "ISC",
   "devDependencies": {
     "electron": "^39.1.1",
+    "electron-builder": "^26.0.12",
     "nodemon": "^3.1.10"
   }
 }
