@@ -1,0 +1,17 @@
+{
+  "name": "screen-capturer",
+  "version": "1.0.0",
+  "description": "A screen capturing app using Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon --ext js,css,html --exec electron .",
+    "dev": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "rayyjeb",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^39.1.1",
+    "nodemon": "^3.1.10"
+  }
+}
